@@ -17,7 +17,7 @@ report:
 ***
 
 ### Variables
-Here you can specify available variables for each preset.
+Here you can specify available variables for each preset. These variables can be referenced in step parameters and in other variables. Also supports interpolation and doesn't interfere with environment variables.
 
 ```
 variables:
