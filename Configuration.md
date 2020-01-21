@@ -1,4 +1,3 @@
-# Configuration
 Highway is using YAML file for configuration. You'll need to create `Highwayfile.yml` in your project's root directory.
 
 ## Highwayfile
