@@ -61,4 +61,4 @@ report:
         channel: "#notify-project-xxx"
 ```
 ***
-First of all you'll need to define version of configuration that you'll be using by key `version`. Then you can define different stages available in given configuration. Every configuration can have many stages. You can read more about that in [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile_versions).
+First of all you'll need to define version of configuration that you'll be using by key `version`. Then you can define different stages available in given configuration. Every configuration can have many stages. You can read more about that in [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile-versions).
