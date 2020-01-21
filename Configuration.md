@@ -44,10 +44,10 @@ deploy:
             scheme: $(XCODEBUILD_SCHEME)
             method: "enterprise"
         - appcenter:
-            api_token: $(APPCENTER_API_TOKEN)
-            owner_name: $(APPCENTER_ORG_NAME)
-            app_name: $(APPCENTER_APP_NAME)
-            distribution_group: $(APPCENTER_DISTRIBUTION_GROUP)
+            api_token: $(ENV:APPCENTER_API_TOKEN)
+            owner_name: $(ENV:APPCENTER_ORG_NAME)
+            app_name: $(ENV:APPCENTER_APP_NAME)
+            distribution_group: $(ENV:APPCENTER_DISTRIBUTION_GROUP)
             notify: false
 
 # Report stage.
