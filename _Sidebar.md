@@ -1,2 +1,17 @@
 ## Getting Started
--  [Getting Started with Highway](https://github.com/netguru/highway/wiki/Getting-Started-with-Highway)
+- [Installation](https://github.com/netguru/highway/wiki/Installation)
+- Configuration 
+    - Available Steps
+        - action
+        - appcenter
+        - appstore
+        - carthage
+        - cocoapods
+        - copy_artifacts
+        - hockeyapp
+        - lane
+        - sh
+        - slack
+        - testflight
+        - xcode_archive
+        - xcode_test
