@@ -1,7 +1,7 @@
 ## Getting Started
 - [Installation](https://github.com/netguru/highway/wiki/Installation)
 - [Configuration](https://github.com/netguru/highway/wiki/Configuration) 
-    - [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile_versions)
+    - [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile-versions)
         - [V1](https://github.com/netguru/highway/wiki/Highwayfile_V1) 
 - Available Steps
     - action
