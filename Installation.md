@@ -1,4 +1,3 @@
-# Installation
 ### Using [Bundler](https://bundler.io/):
 Simply add the following line to your Gemfile:
 ```
