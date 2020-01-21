@@ -1,5 +1,3 @@
-# Highwayfile V1
-
 ### Structure
 ```
 version: 1
