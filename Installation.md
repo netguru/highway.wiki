@@ -14,4 +14,9 @@ import_from_git(
 )
 ```
 
+You can now run Highway by:
+```
+bundle exec fastlane highway preset:<preset-name>
+```
+
 Now when you're ready, you can check [how to configure Highway](https://github.com/netguru/highway/wiki/Configuration).
