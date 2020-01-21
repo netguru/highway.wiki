@@ -1,17 +1,19 @@
 ## Getting Started
 - [Installation](https://github.com/netguru/highway/wiki/Installation)
-- Configuration 
-    - Available Steps
-        - action
-        - appcenter
-        - appstore
-        - carthage
-        - cocoapods
-        - copy_artifacts
-        - hockeyapp
-        - lane
-        - sh
-        - slack
-        - testflight
-        - xcode_archive
-        - xcode_test
+- [Configuration](https://github.com/netguru/highway/wiki/Configuration) 
+    - Highwayfile versions
+        - [V1](https://github.com/netguru/highway/wiki/Highwayfile/V1) 
+- Available Steps
+    - action
+    - appcenter
+    - appstore
+    - carthage
+    - cocoapods
+    - copy_artifacts
+    - hockeyapp
+    - lane
+    - sh
+    - slack
+    - testflight
+    - xcode_archive
+    - xcode_test
