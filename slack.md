@@ -33,6 +33,7 @@ Webhook URL address.
 report:
   default:
     - slack:
+        avatar: ":highway:"
         webhook: $(ENV:SLACK_WEBHOOK_URL)
         channel: "#notify-project-xd"
 ```
