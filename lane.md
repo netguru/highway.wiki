@@ -2,31 +2,25 @@
 Used to run Fastlane lane.
 
 ## Parameters:
-### api_token
-Your HockeyApp API token.
+### name
+Defines lane name to run.
 
 - **Required:** True
 - **Type:** String
 
-### app_id
-Your application ID on HockeyApp.
+### options
+Defines dictionary with lane options.
 
-- **Required:** True
-- **Type:** String
-
-### notify
-Indicates whether notification should be send.
-
-- **Required:** False
-- **Type:** Bool
-- **Default:** False
+- **Required:** false
+- **Type:** Hash
 
 ## Example
 
 ```
 deploy:
-    staging:
-        - hockeyapp:
-            api_token: $(HOCKEYAPP_API_TOKEN)
-            app_id: $(HOCKEYAPP_APP_ID)
+    default:
+        - lane:
+            name: "upload_app"
+            options: 
+                notify: true
 ```
