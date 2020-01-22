@@ -43,9 +43,9 @@ variables:
 
 ## Stages
 Stage represents a phase in the build. This version can support 4 different stages.
-- Bootstrap - used when you're installing dependencies.
-- Test - used when you're testing your application.
-- Deploy - used when you're preparing to deploy your application.
-- Report - used to report about result.
+- **Bootstrap** - used when you're installing dependencies.
+- **Test** - used when you're testing your application.
+- **Deploy** - used when you're preparing to deploy your application.
+- **Report** - used to report about result.
 
 In each of them you can add step that you want to use.
