@@ -16,6 +16,10 @@ import_from_git(
 
 You can now run Highway by:
 ```
+bundle exec fastlane highway
+```
+or by specifying preset:
+```
 bundle exec fastlane highway preset:<preset-name>
 ```
 
