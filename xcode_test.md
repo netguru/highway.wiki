@@ -7,7 +7,7 @@ Indicates whether build folder should be cleaned.
 
 - **Required:** False
 - **Type:** Bool
-- **Default:* True
+- **Default:** True
 
 ### code_coverage
 Indicates whether code coverage should be generated.
