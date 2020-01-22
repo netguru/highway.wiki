@@ -1,0 +1,1 @@
+This wiki and the Highway [README](https://github.com/netguru/highway/blob/develop/README.md) document contains a lot of information, please take your time and read these instructions carefully.
