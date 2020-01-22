@@ -57,7 +57,7 @@ report:
         path: $(ENV:BITRISE_DEPLOY_DIR)
     - slack:
         webhook: $(ENV:SLACK_WEBHOOK_URL)
-        channel: "#notify-project-xxx"
+        channel: "#notify-project-xd"
 ```
 ***
 First of all you'll need to define version of configuration that you'll be using by key `version`. Then you can define different stages available in given configuration. Every configuration can have many stages. You can read more about that in [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile-versions).
