@@ -1,4 +1,5 @@
 ## Getting Started
+- [Home](https://github.com/netguru/highway/wiki)
 - [Installation](https://github.com/netguru/highway/wiki/Installation)
 - [Configuration](https://github.com/netguru/highway/wiki/Configuration) 
     - [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile-versions)
