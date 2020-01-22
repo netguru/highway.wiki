@@ -1,5 +1,5 @@
 ## Description
-Used to run action or lane from Fastlane.
+Used to run Fastlane action.
 
 ## Parameters:
 ### name
@@ -9,7 +9,7 @@ Defines action/lane name to run.
 - **Type:** String
 
 ### options
-Defines dictionary with action/lane options.
+Defines dictionary with action options.
 
 - **Required:** false
 - **Type:** Hash
