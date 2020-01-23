@@ -1,5 +1,5 @@
 ## Description
-Used to upload IPA to AppStore.
+Used to upload IPA to AppStore. You must have at least `Developer` permission to upload new builds or `App Manager` if you want to create new version automatically with this step.
 
 ## Parameters:
 ### app_identifier
