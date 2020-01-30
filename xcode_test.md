@@ -46,6 +46,13 @@ Scheme that should be used.
 - **Required:** True
 - **Type:** String
 
+### skip_build
+Indicates whether debug build should be skipped before test build. This means that if there is a built product in DerivedData, it will use it instead of recompiling your app.
+
+- **Required:** False
+- **Type:** Bool
+- **Default:** False
+
 ### settings
 Custom settings that will be used.
 
