@@ -30,6 +30,8 @@ Represent a specific workflow which you've probably used before in any tool like
 ## Variables
 Here you can specify available variables for each preset. These variables can be referenced in step parameters and in other variables. Also supports interpolation and doesn't interfere with environment variables.
 
+**All variable names must be in upper case format** - otherwise Highway will return an error `Invalid variable name/value`.
+
 ```
 variables:
     default:
