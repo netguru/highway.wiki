@@ -13,12 +13,6 @@ Your AppCenter API token. See [how to generate token](https://docs.microsoft.com
 - **Required:** True
 - **Type:** String
 
-### owner_name
-AppCenter account name of the owner of the app.
-
-- **Required:** True
-- **Type:** String
-
 ### app_name
 Your application name.
 
@@ -28,16 +22,28 @@ Your application name.
 ### distribution_group
 Groups for which application will be distributed.
 
-- **Required:** false
+- **Required:** False
 - **Type:** String
 - **Default:** " * "
+
+### dsym
+Path to your symbols file.
+
+- **Required:** False
+- **Type:** String
 
 ### notify
 Indicates whether distribution groups should be notified.
 
-- **Required:** false
+- **Required:** False
 - **Type:** Bool
-- **Default:** false
+- **Default:** False
+
+### owner_name
+AppCenter account name of the owner of the app.
+
+- **Required:** True
+- **Type:** String
 
 ## Example
 
