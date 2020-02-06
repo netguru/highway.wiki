@@ -24,3 +24,7 @@ bundle exec fastlane highway preset:<preset-name>
 ```
 
 Now when you're ready, you can check [how to configure Highway](https://github.com/netguru/highway/wiki/Configuration).
+
+### Installation on CI
+
+This repository is still private, so that's why you will need to configure credentials for gem sources. You can read more about it [here](https://bundler.io/v1.15/bundle_config.html#CREDENTIALS-FOR-GEM-SOURCES).
