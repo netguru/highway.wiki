@@ -27,7 +27,7 @@ Groups for which application will be distributed.
 - **Default:** " * "
 
 ### dsym
-Path to your symbols file.
+Path to your symbols file. Step will use dsym from ipa directory by default.
 
 - **Required:** False
 - **Type:** String
