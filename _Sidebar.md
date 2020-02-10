@@ -11,7 +11,6 @@
     - [carthage](https://github.com/netguru/highway/wiki/carthage)
     - [cocoapods](https://github.com/netguru/highway/wiki/cocoapods)
     - [copy_artifacts](https://github.com/netguru/highway/wiki/copy_artifacts)
-    - [hockeyapp](https://github.com/netguru/highway/wiki/hockeyapp)
     - [lane](https://github.com/netguru/highway/wiki/lane)
     - [sh](https://github.com/netguru/highway/wiki/sh)
     - [slack](https://github.com/netguru/highway/wiki/slack)
