@@ -10,7 +10,7 @@ Command that should be used.
 - **Default:** "bootstrap"
 
 ### github_token
-Your GitHub access token.
+Your GitHub access token. Setting up Carthage with access token will allow it to download libraries without hitting API rate limit. This way Carthage step will run faster - if library can be downloaded, Carthage will do that, rather than compiling dependency.
 
 - **Required:** False
 - **Type:** String
