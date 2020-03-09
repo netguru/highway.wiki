@@ -10,7 +10,7 @@ Next thing will be adding `Fastfile` in `fastlane` directory with content:
 ```
 import_from_git(
 	url: "https://github.com/netguru/highway.git",
-	branch: "master"
+	version: "~> 1.0.0"
 )
 ```
 
