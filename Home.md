@@ -1,4 +1,4 @@
-# Highway
+![](https://github.com/netguru/highway/blob/develop/Images/highway-header%402x.png)
 > [It's my way or the highway.](https://en.wikipedia.org/wiki/My_way_or_the_highway)
 
 Welcome to the Highway wiki. Please choose your topic from the sidebar on the right.
