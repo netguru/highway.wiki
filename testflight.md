@@ -29,12 +29,16 @@ Your AppStore Connect password.
 ### skip_submission
 Skip the distributing action and only upload the ipa file.
 
+**Warning:** Your AppStore Connect password is required if set to `True`.
+
 - **Required:** False
 - **Type:** Bool
 - **Default:** True
 
 ### skip_waiting_for_build_processing
 Indicates whether step should wait for the build to appear on AppStore Connect.
+
+**Warning:** Your AppStore Connect password is required if set to `True`.
 
 - **Required:** False
 - **Type:** Bool
