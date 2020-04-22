@@ -45,6 +45,13 @@ AppCenter account name of the owner of the app.
 - **Required:** True
 - **Type:** String
 
+### upload_dsym_only
+Indicates whether only dsym should be uploaded.
+
+- **Required:** False
+- **Type:** Bool
+- **Default:** False
+
 ## Example
 
 ```
