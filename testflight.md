@@ -1,7 +1,7 @@
 ## Description
 Used to upload IPA to TestFlight.
 
-## Parameters:
+## Parameters
 |Name|Description|Required|Type|Default|
 |---|---|---|---|---|
 |apple_id|Your application identifier on AppStore Connect.|True|String|-|
