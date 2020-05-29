@@ -1,12 +1,10 @@
 ## Description
 Used to run shell command.
 
-## Parameters:
-### command
-Command to run.
-
-- **Required:** True
-- **Type:** String
+## Parameters
+|Name|Description|Required|Type|Default|
+|---|---|---|---|---|
+|command|Command to run.|True|String|-|
 
 ## Example
 
