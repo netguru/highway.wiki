@@ -1,18 +1,11 @@
 ## Description
 Used to run Fastlane action.
 
-## Parameters:
-### name
-Defines action/lane name to run.
-
-- **Required:** True
-- **Type:** String
-
-### options
-Defines dictionary with action options.
-
-- **Required:** false
-- **Type:** Hash
+## Parameters
+|Name|Description|Required|Type|Default|
+|---|---|---|---|---|
+|name|Defines action/lane name to run.|True|String|-|
+|options|Defines dictionary with action options.|False|Hash(Any)|{}|
 
 ## Example
 
