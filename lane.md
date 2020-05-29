@@ -1,18 +1,11 @@
 ## Description
 Used to run Fastlane lane.
 
-## Parameters:
-### name
-Defines lane name to run.
-
-- **Required:** True
-- **Type:** String
-
-### options
-Defines dictionary with lane options.
-
-- **Required:** false
-- **Type:** Hash
+## Parameters
+|Name|Description|Required|Type|Default|
+|---|---|---|---|---|
+|name|Defines lane name to run.|True|String|-|
+|options|Defines dictionary with lane options.|False|Hash(Any)|{}|
 
 ## Example
 
