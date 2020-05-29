@@ -1,31 +1,13 @@
 ## Description
 Used to send Slack report.
 
-## Parameters:
-### avatar
-URL or emoji for avatar visible on Slack.
-
-- **Required:** False
-- **Type:** AnyOf(URL, String)
-
-### channel
-Slack channel on which report will appear.
-
-- **Required:** True
-- **Type:** String
-
-### username
-Slack username which will send report.
-
-- **Required:** False
-- **Type:** String
-- **Default:** "Highway"
-
-### webhook
-Webhook URL address.
-
-- **Required:** True
-- **Type:** URL
+## Parameters
+|Name|Description|Required|Type|Default|
+|---|---|---|---|---|
+|avatar|URL or emoji for avatar visible on Slack.|False|AnyOf(URL, String)|-|
+|channel|Slack channel on which report will appear.|True|String|-|
+|username|Slack username which will send report.|False|String|"Highway"|
+|webhook|Webhook URL address.|True|URL|-|
 
 ## Example
 
