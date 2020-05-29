@@ -1,12 +1,10 @@
 ## Description
 Used to copy artifacts which arose during Highway work.
 
-## Parameters:
-### path
-Path where artifacts should be copied.
-
-- **Required:** True
-- **Type:** String
+## Parameters
+|Name|Description|Required|Type|Default|
+|---|---|---|---|---|
+|path|Path where artifacts should be copied.|True|String|-|
 
 ## Example
 
