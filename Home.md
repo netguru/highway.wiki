@@ -25,7 +25,7 @@ We've used Bitrise and sometimes Fastlane to automate our development flow. Howe
 - **It consists of imperative instructions.** Easy to use at first but not so maintainable after a while. If you want to write complicated workflows like we do in Netguru, Fastlane quickly turns into a if-o-mania.
 - **It has unreasonable defaults .** It was designed for small teams and indie developers, not for large teams and even larger projects, especially with multiple targets and build configurations.
 - **Advanced usage requires Ruby skills .** This can be a huge blocker for teams like ours. While knowledge of additional technologies is always appreciated, it shouldn’t be a requirement.
- - **It lazily defers errors .** Failures after 30 mins because of a typo? Standard.
+- **It lazily defers errors .** Failures after 30 mins because of a typo? Standard.
 Decentralized configuration. Requires us to still use spreadsheets if we want many projects to adopt a change in the development flow.
 - **It carries a huge compatibility burden .** Fastfile is just an eval'd Ruby file. This means that Fastlane just can’t break backwards compatibility. That is clearly visible if you dive into its codebase.
 
