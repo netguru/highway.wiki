@@ -1,0 +1,1 @@
+Highway can be integrated with many CI services. Here you can find some templates for the CI configuration with Highway.
