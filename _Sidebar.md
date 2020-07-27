@@ -3,7 +3,9 @@
 - [Installation](https://github.com/netguru/highway/wiki/Installation)
 - [Configuration](https://github.com/netguru/highway/wiki/Configuration) 
     - [Highwayfile versions](https://github.com/netguru/highway/wiki/Highwayfile-versions)
-        - [V1](https://github.com/netguru/highway/wiki/Highwayfile-V1) 
+        - [V1](https://github.com/netguru/highway/wiki/Highwayfile-V1)    
+    - [CI Integration]():
+        - [Bitrise](https://github.com/netguru/highway/wiki/Bitrise)
 - Available Steps
     - [action](https://github.com/netguru/highway/wiki/action)
     - [appcenter](https://github.com/netguru/highway/wiki/appcenter)
