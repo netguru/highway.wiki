@@ -1,5 +1,5 @@
 ## Description
-Used to upload IPA to AppCenter. Additional plugin is required to run this step.
+Used to upload IPA to App Center. Additional plugin is required to run this step.
 
 Please add to your `Gemfile`:
 ```
@@ -8,7 +8,7 @@ gem 'fastlane-plugin-appcenter'
 
 ## Parameters:
 ### api_token
-Your AppCenter API token. See [how to generate token](https://docs.microsoft.com/en-us/appcenter/api-docs/).
+Your App Center API token. See [how to generate token](https://docs.microsoft.com/en-us/appcenter/api-docs/).
 
 - **Required:** True
 - **Type:** String
@@ -40,7 +40,7 @@ Indicates whether distribution groups should be notified.
 - **Default:** False
 
 ### owner_name
-AppCenter account name of the owner of the app.
+App Center account name of the owner of the app.
 
 - **Required:** True
 - **Type:** String
@@ -51,6 +51,13 @@ Indicates whether only dsym should be uploaded.
 - **Required:** False
 - **Type:** Bool
 - **Default:** False
+
+### release_notes
+Release notes given as a string that will be added to the App Center release.
+
+- **Required:** False
+- **Type:** String
+- **Default:** ""
 
 ## Example
 
