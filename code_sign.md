@@ -3,13 +3,15 @@ Used for code signing.
 
 We're using [GPG](https://gnupg.org/index.html) to store project certificates and provisioning profiles safely in the repository.
 
-### How To
-
+### How to
 - First of all, please make sure that you have `gpg` installed on your machine. 
 - Next thing will be to export provisioning profiles and certificates. Please note that certificates should be locked with `passphrase` (the same that you will provide as a parameter).
 - Create an `zip` archive with exported profiles and certificates.
 - Encode the archive (`gpg --symmetric --cipher-algo AES256 {file_name}.zip`). Please use the same `passphrase` that you've used to lock certificates.
 - Save file in repository.
+
+### Other solutions
+You can still use [sigh](https://docs.fastlane.tools/actions/sigh/) and [match](https://docs.fastlane.tools/actions/match/) from Fastlane by [`action` step](https://github.com/netguru/highway/wiki/action).
 
 ## Parameters
 |Name|Description|Required|Type|Default|
