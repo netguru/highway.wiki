@@ -14,6 +14,7 @@
     - [appstore](https://github.com/netguru/highway/wiki/appstore)
     - [carthage](https://github.com/netguru/highway/wiki/carthage)
     - [cocoapods](https://github.com/netguru/highway/wiki/cocoapods)
+    - [code_sign](https://github.com/netguru/highway/wiki/code_sign)
     - [copy_artifacts](https://github.com/netguru/highway/wiki/copy_artifacts)
     - [lane](https://github.com/netguru/highway/wiki/lane)
     - [sh](https://github.com/netguru/highway/wiki/sh)
